@@ -38,6 +38,24 @@ BANKAI 2.0 additions:
 - `processes` — Windows task list
 - Tab — command completion
 
+## Screenshots
+
+### BANKAI Dashboard
+![BANKAI Dashboard](assets/dashboard.png)
+
+### Command Execution
+![Command Execution](assets/commands.png)
+![Command Execution](assets/sys.png)
+![Command Execution](assets/monitor.png)
+![Command Execution](assets/battery.png)
+![Command Execution](assets/disks.png)
+![Command Execution](assets/net.png)
+![Command Execution](assets/ip.png)
+
+### Themes available
+![Themes](assets/theme.png)
+
+
 ## Launch from any CMD window
 The included `bankai.cmd` launches BANKAI from its current installation folder.
 1. Move the project to a permanent location, e.g. `C:\Tools\BANKAI`.
